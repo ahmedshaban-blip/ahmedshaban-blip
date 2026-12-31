@@ -21,7 +21,7 @@ I'm a **full-stack developer** from Egypt — Flutter developer at **Truck World
 <a href="https://play.google.com/store/apps/details?id=com.quvlox.cvbuilder"><img src="https://quvlox-studio.vercel.app/assets/shot-1-Du-Pe6ED.webp" width="49%" alt="CV Builder on Google Play"/></a>
 <a href="https://play.google.com/store/apps/details?id=quvlox.nassy.com"><img src="https://quvlox-studio.vercel.app/assets/shot-1-ZLmIoLSA.webp" width="49%" alt="Nassy on Google Play"/></a>
 <a href="https://play.google.com/store/apps/details?id=com.rssreader.pro"><img src="https://quvlox-studio.vercel.app/assets/shot-1-73m6VEe-.webp" width="49%" alt="RSS Reader on Google Play"/></a>
-<a href="https://melano.store/"><img src="https://quvlox-studio.vercel.app/assets/shot-1-ChinPo5k.webp" width="49%" alt="Melano e-commerce store"/></a>
+<a href="https://melano.store/"><img src="./assets/card-melano-portrait.jpg" width="49%" alt="Melano e-commerce store"/></a>
 
 </div>
 
