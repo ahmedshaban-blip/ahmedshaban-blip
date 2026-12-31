@@ -32,7 +32,7 @@
     <text x="64" y="252" font-family="Verdana, sans-serif" font-size="25" fill="#2DD4BF" opacity="0">Flutter apps, shipped to Google Play
       <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.85;1" dur="3s" begin="0s" repeatCount="indefinite"/>
     </text>
-    <text x="64" y="252" font-family="Verdana, sans-serif" font-size="25" fill="#2DD4BF" opacity="0">React / Next.js web apps & dashboards
+    <text x="64" y="252" font-family="Verdana, sans-serif" font-size="25" fill="#2DD4BF" opacity="0">React / Next.js web apps &amp; dashboards
       <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.85;1" dur="3s" begin="3s" repeatCount="indefinite"/>
     </text>
     <text x="64" y="252" font-family="Verdana, sans-serif" font-size="25" fill="#2DD4BF" opacity="0">Node.js · Express · MongoDB backends
