@@ -25,8 +25,6 @@ I'm a **full-stack developer** from Egypt — Flutter developer at **Truck World
 
 </div>
 
-More work: **[Enjez](https://enjez.vercel.app/)** service-booking platform (web + mobile, payments) · **[playshots](https://github.com/ahmedshaban-blip/playshots)** Google Play screenshot studio · **[flutter-skills](https://github.com/ahmedshaban-blip/flutter-skills)** agent skills for Flutter · **[My Portfolio](https://ahmedshaban.vercel.app)**
-
 ## Stack
 
 <div align="center">
